@@ -23,3 +23,8 @@
 地址一：https://github.com/binwind8/tncode
 
 地址二：http://aso.39gs.com/tncode/tncode.rar
+
+我的新网站：http://v.bh41.com/
+小姐姐图库APP：https://v.bh41.com/app/down.html
+
+
